@@ -8,12 +8,12 @@ Start-Sleep -Seconds 2  # Prepare time
 Start-Sleep -Milliseconds 500
 
 # Type 'cmd' and press Enter
-[System.Windows.Forms.SendKeys]::SendWait('cmd{ENTER}')
+[System.Windows.Forms.SendKeys]::SendWait('PowerShell{ENTER}')
 
 Start-Sleep -Seconds 1
 
 # Type the curl command and press Enter
-[System.Windows.Forms.SendKeys]::SendWait('curl ascii.live/rick{ENTER}')
+[System.Windows.Forms.SendKeys]::SendWait('Start-Process "https://www.youtube.com/watch?v=dQw4w9WgXcQ"{ENTER}')
 "@
 
 Invoke-Expression $script
